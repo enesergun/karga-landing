@@ -73,7 +73,7 @@ const jsonLd = {
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.8",
-        "ratingCount": "154",
+        "ratingCount": "1638",
       },
       "screenshot": [
         "https://kargasoru.netlify.app/library.webp",

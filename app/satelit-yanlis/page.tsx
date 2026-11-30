@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import HeroPhones from "../components/HeroPhones";
+import TrustSection from "../components/TrustSection";
 
 export const metadata: Metadata = {
   title: "Dijital Yanlış Defteri | Telefondan Hata Soru Bankası - Karga",
@@ -50,7 +52,7 @@ const jsonLd = {
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.8",
-        "ratingCount": "154",
+        "ratingCount": "1638",
       },
       "downloadUrl": "https://apps.apple.com/tr/app/karga-sorular%C4%B1-asla-unutma/id6770515165",
       "sameAs": [
@@ -230,46 +232,14 @@ export default function YanlisSatellitePage() {
             </div>
           </header>
 
-          {/* App Screens Content */}
-          <div className="w-full lg:mt-0 z-10 perspective-1000 flex justify-center items-center lg:flex-1 lg:h-full">
-            <div className="relative w-full h-[380px] sm:h-[520px] lg:h-full lg:max-h-[70vh] flex items-center justify-center">
-              {/* Left Screen */}
-              <div className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-[120%] lg:-translate-x-[130%] w-auto h-[75%] lg:h-[80%] xl:h-[90%] aspect-[9/19.5] mt-4 lg:-mt-8 rotate-0 lg:-rotate-12 z-10 opacity-90 hover:opacity-100 hover:z-40 lg:hover:scale-105 lg:hover:-rotate-6 transition-all duration-500">
-                <Image
-                  src="/library.webp"
-                  alt="Karga Yanlış Defteri Uygulaması - Kütüphane Görünümü"
-                  fill
-                  sizes="(max-width: 640px) 25vw, (max-width: 1024px) 30vw, 20vw"
-                  className="object-contain drop-shadow-xl"
-                />
-              </div>
+          {/* Uygulama ekranları: ana sayfa, hatırlatıcı, Karga Kanat */}
 
-              {/* Center Screen */}
-              <div className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 w-auto h-[90%] lg:h-[95%] xl:h-[100%] aspect-[9/19.5] z-30 hover:scale-105 transition-all duration-500">
-                <Image
-                  src="/add.webp"
-                  alt="Karga Telefondan Yanlış Defteri Oluşturma Ekranı"
-                  fill
-                  priority
-                  sizes="(max-width: 640px) 35vw, (max-width: 1024px) 40vw, 30vw"
-                  className="object-contain drop-shadow-2xl"
-                />
-              </div>
-
-              {/* Right Screen */}
-              <div className="absolute top-1/2 left-1/2 -translate-y-1/2 translate-x-[20%] lg:translate-x-[30%] w-auto h-[75%] lg:h-[80%] xl:h-[90%] aspect-[9/19.5] mt-4 lg:-mt-8 rotate-0 lg:rotate-12 z-20 opacity-90 hover:opacity-100 hover:z-40 lg:hover:scale-105 lg:hover:rotate-6 transition-all duration-500">
-                <Image
-                  src="/reminder.webp"
-                  alt="Karga Akıllı Hatırlatıcı ile Tekrar Et"
-                  fill
-                  sizes="(max-width: 640px) 25vw, (max-width: 1024px) 30vw, 20vw"
-                  className="object-contain drop-shadow-xl"
-                />
-              </div>
-            </div>
-          </div>
+          <HeroPhones />
         </div>
       </section>
+
+      {/* Kullanıcı yorumları ve güven */}
+      <TrustSection />
 
       {/* GEO & AI Search Capsule Section with Semantic Article Markup */}
       <article className="w-full bg-surface border-t border-border py-16 px-4 sm:px-8 lg:py-24 relative overflow-hidden">

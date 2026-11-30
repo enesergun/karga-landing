@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
+import HeroPhones from "./components/HeroPhones";
+import TrustSection from "./components/TrustSection";
 import QrCodeCard from "./components/QrCodeCard";
 
 export default function Home() {
@@ -97,44 +99,9 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Images Content */}
-          <div className="w-full lg:mt-0 z-10 perspective-1000 flex justify-center items-center lg:flex-1 lg:h-full">
-            <div className="relative w-full h-[380px] sm:h-[520px] lg:h-full lg:max-h-[70vh] flex items-center justify-center">
-              {/* Left App Screen */}
-              <div className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-[120%] lg:-translate-x-[130%] w-auto h-[75%] lg:h-[80%] xl:h-[90%] aspect-[9/19.5] mt-4 lg:-mt-8 rotate-0 lg:-rotate-12 z-10 opacity-90 hover:opacity-100 hover:z-40 lg:hover:scale-105 lg:hover:-rotate-6 transition-all duration-500">
-                <Image
-                  src="/library.webp"
-                  alt="Karga Mobil Uygulaması Kütüphane Ekranı - Çözemediğin Soruları Listele ve Filtrele"
-                  fill
-                  sizes="(max-width: 640px) 25vw, (max-width: 1024px) 30vw, 20vw"
-                  className="object-contain drop-shadow-xl"
-                />
-              </div>
+          {/* Uygulama ekranları: ana sayfa, hatırlatıcı, Karga Kanat */}
 
-              {/* Center App Screen */}
-              <div className="absolute top-1/2 left-1/2 -translate-y-1/2 -translate-x-1/2 w-auto h-[90%] lg:h-[95%] xl:h-[100%] aspect-[9/19.5] z-30 hover:scale-105 transition-all duration-500">
-                <Image
-                  src="/add.webp"
-                  alt="Karga Mobil Uygulaması Soru Ekleme Ekranı - Sorunun Fotoğrafını Çek ve Kütüphanene Kaydet"
-                  fill
-                  priority
-                  sizes="(max-width: 640px) 35vw, (max-width: 1024px) 40vw, 30vw"
-                  className="object-contain drop-shadow-2xl"
-                />
-              </div>
-
-              {/* Right App Screen */}
-              <div className="absolute top-1/2 left-1/2 -translate-y-1/2 translate-x-[20%] lg:translate-x-[30%] w-auto h-[75%] lg:h-[80%] xl:h-[90%] aspect-[9/19.5] mt-4 lg:-mt-8 rotate-0 lg:rotate-12 z-20 opacity-90 hover:opacity-100 hover:z-40 lg:hover:scale-105 lg:hover:rotate-6 transition-all duration-500">
-                <Image
-                  src="/reminder.webp"
-                  alt="Karga Mobil Uygulaması Akıllı Hatırlatıcı Ekranı - Yanlış Soruları Programlı Olarak Tekrar Et"
-                  fill
-                  sizes="(max-width: 640px) 25vw, (max-width: 1024px) 30vw, 20vw"
-                  className="object-contain drop-shadow-xl"
-                />
-              </div>
-            </div>
-          </div>
+          <HeroPhones />
         </div>
 
         {/* Mobile Actions (Visible on Mobile/Tablet only) */}
@@ -231,6 +198,9 @@ export default function Home() {
           </svg>
         </div>
       </section>
+
+      {/* Kullanıcı yorumları ve güven */}
+      <TrustSection />
 
       {/* GEO & AI Search Optimized Capsule Content Section */}
       <section className="w-full bg-surface border-t border-border py-16 px-4 sm:px-8 lg:py-24 relative overflow-hidden">
